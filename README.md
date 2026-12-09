@@ -2,7 +2,7 @@
 
 **Graduate AI/ML Engineer** · Hyderabad, India
 
-[LinkedIn](https://www.linkedin.com/in/preetam-naik2k4) · [Email](mailto:pritam.exe2k4@gmail.com)
+[Portfolio](https://pritamexeportfolio.lovable.app) · [LinkedIn](https://www.linkedin.com/in/preetam-naik2k4) · [Email](mailto:pritam.exe2k4@gmail.com)
 
 ## Skills
 
